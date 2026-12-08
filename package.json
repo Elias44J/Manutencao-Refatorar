@@ -1,0 +1,23 @@
+{
+  "name": "manutencao-refatorar",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Elias44J/Manutencao-Refatorar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Elias44J/Manutencao-Refatorar/issues"
+  },
+  "homepage": "https://github.com/Elias44J/Manutencao-Refatorar#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
